@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Masha Chocolates | Luxury Handcrafted Chocolate</title>
+    <meta name="description" content="Experience Masha Chocolates. Small-batch, ethically sourced cacao, handcrafted for those who savor the ultimate luxury indulgence.">
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header class="header">
+        <div class="logo">
+            <a href="#">Masha</a>
+        </div>
+        <nav class="nav">
+            <ul>
+                <li><a href="#story">Our Story</a></li>
+                <li><a href="#craft">Craftsmanship</a></li>
+                <li><a href="#collection">Collection</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <!-- 1. HERO SECTION -->
+        <section id="hero" class="hero section-dark">
+            <div class="hero-bg">
+                <img id="hero-img" src="./assets/hero_bg.png" alt="Luxury Chocolates">
+            </div>
+            <div class="hero-content">
+                <h1 class="hero-title">Crafted for those who savor</h1>
+                <p class="hero-subtitle">Masha Chocolates</p>
+                <a href="#collection" class="btn btn-primary">Discover the Collection</a>
+            </div>
+            <div class="scroll-indicator">
+                <div class="mouse"></div>
+                <span>Scroll</span>
+            </div>
+        </section>
+
+        <!-- 2. BRAND STORY SECTION -->
+        <section id="story" class="brand-story section-light spacing-block">
+            <div class="container dual-col">
+                <div class="text-content reveal-on-scroll">
+                    <h2>Our Heritage</h2>
+                    <p>Born from a relentless passion for excellence, Masha crafts chocolate that transcends ordinary taste.</p> 
+                    <p>Every piece is a testament to our artisanal heritage, meticulously handcrafted from ethically sourced, small-batch cacao.</p>
+                </div>
+                <div class="image-wrapper reveal-on-scroll img-anim">
+                    <img src="./assets/brand_story.png" alt="Handcrafting premium chocolate">
+                </div>
+            </div>
+        </section>
+
+        <!-- 3. FEATURES/PILLARS SECTION -->
+        <section id="craft" class="pillars section-dark spacing-block">
+            <div class="container">
+                <h2 class="section-title text-center reveal-on-scroll">The Art of Chocolate</h2>
+                <div class="pillars-grid">
+                    <article class="pillar-card reveal-on-scroll fade-up-1">
+                        <div class="pillar-icon">🌱</div>
+                        <h3>Single-Origin Cacao</h3>
+                        <p>Ethically and sustainably sourced from small, dedicated farms.</p>
+                    </article>
+                    <article class="pillar-card reveal-on-scroll fade-up-2">
+                        <div class="pillar-icon">🙌</div>
+                        <h3>Handcrafted Process</h3>
+                        <p>Small-batch artisan production, ensuring meticulous detail in every bite.</p>
+                    </article>
+                    <article class="pillar-card reveal-on-scroll fade-up-3">
+                        <div class="pillar-icon">✨</div>
+                        <h3>Pure Indulgence</h3>
+                        <p>No artificial ingredients, just pure, unadulterated chocolate perfection.</p>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- 4. PRODUCT SHOWCASE SECTION -->
+        <section id="collection" class="showcase section-light spacing-block">
+            <div class="container">
+                <h2 class="section-title text-center reveal-on-scroll">Exclusive Collection</h2>
+                <div class="product-grid">
+                    <article class="product-card reveal-on-scroll fade-up-1">
+                        <div class="product-img-wrapper">
+                            <div class="img-placeholder" style="background: linear-gradient(135deg, #2a1f1a, #1a1512);"></div>
+                        </div>
+                        <div class="product-info">
+                            <h3 class="product-title">Midnight Reserve</h3>
+                            <p class="product-price">$45.00</p>
+                        </div>
+                    </article>
+                    <article class="product-card reveal-on-scroll fade-up-2">
+                        <div class="product-img-wrapper">
+                            <img src="./assets/product_truf.png" alt="Golden Truffle Collection" />
+                        </div>
+                        <div class="product-info">
+                            <h3 class="product-title">Golden Truffle Collection</h3>
+                            <p class="product-price">$65.00</p>
+                        </div>
+                    </article>
+                    <article class="product-card reveal-on-scroll fade-up-3">
+                        <div class="product-img-wrapper">
+                            <div class="img-placeholder" style="background: linear-gradient(135deg, #443228, #32231b);"></div>
+                        </div>
+                        <div class="product-info">
+                            <h3 class="product-title">Cacao Noir</h3>
+                            <p class="product-price">$38.00</p>
+                        </div>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- 6. CALL TO ACTION SECTION -->
+        <section class="cta section-dark spacing-block" id="cta">
+            <div class="container text-center reveal-on-scroll">
+                <h2 class="section-title" style="margin-bottom: var(--space-3)">Experience Masha</h2>
+                <p>Join our exclusive circle for early access to limited releases and bespoke offerings.</p>
+                <form class="cta-form" onsubmit="event.preventDefault();">
+                    <label for="email-input" class="sr-only">Email Address</label>
+                    <input type="email" id="email-input" placeholder="Your Email Address" required />
+                    <button type="submit" class="btn btn-gold">Subscribe</button>
+                </form>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <div class="container footer-content">
+            <div class="footer-logo">Masha</div>
+            <div class="footer-links">
+                <a href="#story">Story</a>
+                <a href="#craft">Craft</a>
+                <a href="#collection">Shop</a>
+                <a href="#cta">Contact</a>
+            </div>
+            <div class="footer-socials">
+                <a href="#" aria-label="Instagram">IG</a>
+                <a href="#" aria-label="Twitter">TW</a>
+                <a href="#" aria-label="Facebook">FB</a>
+            </div>
+        </div>
+        <div class="container footer-bottom">
+            <p>&copy; 2026 Masha Chocolates. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
